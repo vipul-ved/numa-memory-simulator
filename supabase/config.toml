@@ -1,0 +1,4 @@
+project_id = "yucpoatznviwyzqxmqvu"
+
+[functions.explain-simulation]
+verify_jwt = false
